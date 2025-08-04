@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Card Gallery | Responsive Design</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar is-primary" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="#">
+                <i class="fas fa-palette mr-2"></i>
+                <strong>Modern Gallery</strong>
+            </a>
+        </div>
+        <div class="navbar-end">
+            <div class="navbar-item">
+                <div class="buttons">
+                    <a class="button is-light is-small">
+                        <i class="fas fa-moon mr-2"></i>
+                        <span>Theme</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero is-primary is-bold">
+        <div class="hero-body">
+            <div class="container">
+                <div class="has-text-centered">
+                    <h1 class="title is-1">
+                        ✨ Modern Card Gallery ✨
+                    </h1>
+                    <p class="subtitle">
+                        Discover beautiful cards with stunning visuals and smooth interactions
+                    </p>
+                    <div class="mt-5">
+                        <span class="tag is-light is-medium mr-2">
+                            <i class="fas fa-mobile-alt mr-1"></i>Responsive
+                        </span>
+                        <span class="tag is-light is-medium mr-2">
+                            <i class="fas fa-paint-brush mr-1"></i>Modern UI
+                        </span>
+                        <span class="tag is-light is-medium">
+                            <i class="fas fa-magic mr-1"></i>Interactive
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Grid Layout -->
+            <div class="columns is-multiline">
+                
+                <!-- Card 1 -->
+                <div class="column is-12-mobile is-6-tablet is-4-desktop">
+                    <div class="card custom-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" 
+                                     alt="Mountain Landscape">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Mountain Adventure</p>
+                                    <p class="subtitle is-6">Explore the wilderness</p>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Discover breathtaking mountain landscapes and embark on unforgettable adventures in nature's most beautiful settings.</p>
+                                <div class="tags">
+                                    <span class="tag is-primary">Nature</span>
+                                    <span class="tag is-info">Adventure</span>
+                                    <span class="tag is-success">Outdoor</span>
+                                </div>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-heart mr-2"></i>Like
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-bookmark mr-2"></i>Save
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="column is-12-mobile is-6-tablet is-4-desktop">
+                    <div class="card custom-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" 
+                                     alt="Forest Path">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Forest Walk</p>
+                                    <p class="subtitle is-6">Peaceful nature trails</p>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Walk through serene forest paths surrounded by towering trees and the soothing sounds of nature.</p>
+                                <div class="tags">
+                                    <span class="tag is-primary">Forest</span>
+                                    <span class="tag is-warning">Peaceful</span>
+                                    <span class="tag is-success">Walking</span>
+                                </div>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-heart mr-2"></i>Like
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-bookmark mr-2"></i>Save
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="column is-12-mobile is-6-tablet is-4-desktop">
+                    <div class="card custom-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" 
+                                     alt="Ocean View">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Ocean Breeze</p>
+                                    <p class="subtitle is-6">Coastal relaxation</p>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Feel the ocean breeze and listen to the waves while enjoying the stunning coastal views.</p>
+                                <div class="tags">
+                                    <span class="tag is-info">Ocean</span>
+                                    <span class="tag is-warning">Relaxation</span>
+                                    <span class="tag is-danger">Coastal</span>
+                                </div>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-heart mr-2"></i>Like
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-bookmark mr-2"></i>Save
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="column is-12-mobile is-6-tablet is-4-desktop">
+                    <div class="card custom-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" 
+                                     alt="City Skyline">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Urban Life</p>
+                                    <p class="subtitle is-6">City adventures</p>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Experience the vibrant energy of city life with modern architecture and bustling streets.</p>
+                                <div class="tags">
+                                    <span class="tag is-dark">Urban</span>
+                                    <span class="tag is-info">City</span>
+                                    <span class="tag is-warning">Modern</span>
+                                </div>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-heart mr-2"></i>Like
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-bookmark mr-2"></i>Save
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="column is-12-mobile is-6-tablet is-4-desktop">
+                    <div class="card custom-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" 
+                                     alt="Sunset">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Golden Hour</p>
+                                    <p class="subtitle is-6">Magical moments</p>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Capture the magical golden hour when the sun paints the sky with beautiful warm colors.</p>
+                                <div class="tags">
+                                    <span class="tag is-warning">Sunset</span>
+                                    <span class="tag is-danger">Golden</span>
+                                    <span class="tag is-success">Photography</span>
+                                </div>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-heart mr-2"></i>Like
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-bookmark mr-2"></i>Save
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="column is-12-mobile is-6-tablet is-4-desktop">
+                    <div class="card custom-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" 
+                                     alt="Garden">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Garden Paradise</p>
+                                    <p class="subtitle is-6">Blooming beauty</p>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Explore beautiful gardens filled with colorful flowers and peaceful walking paths.</p>
+                                <div class="tags">
+                                    <span class="tag is-success">Garden</span>
+                                    <span class="tag is-primary">Flowers</span>
+                                    <span class="tag is-info">Peaceful</span>
+                                </div>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-heart mr-2"></i>Like
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </a>
+                            <a href="#" class="card-footer-item">
+                                <i class="fas fa-bookmark mr-2"></i>Save
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p>
+                <strong>Responsive Card Gallery</strong> built with <a href="https://bulma.io/">Bulma CSS Framework</a>.
+            </p>
+            <p>
+                <i class="fas fa-code mr-2"></i>Made with ❤️ for responsive design
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
